@@ -18,7 +18,13 @@ I got my master's degree in Electrical and Computer Engineering at [Brown Univer
 
 My research lies in **reinforcement learning**, bridging theory and practice. On the theoretical side, I study sample-efficient learning and continual reinforcement learning; on the practical side, I apply these ideas to robotics, LLMs, and AI safety. More details can be found in my [research statement](/blog/research-statement/){:target="_self"}.
 
-<!-- <span style="color:#b30000;"><strong>Actively seeking Summer 2026 internship opportunities — please feel free to reach out!</strong></span> -->
+<p style="color: #b42318;">
+  <strong>
+    I’ll be at NeurIPS 2026 in Atlanta! If you’ll be there too, I’d love to hear what you’re working on or just grab a coffee. Feel free to <a href="mailto:renhaozhang@cs.umass.edu" style="color: inherit; text-decoration: underline;">email me</a>!
+  </strong>
+</p>
+
+<!-- <span style="color:#b30000;"><strong>Actively seeking Summer 2027 internship opportunities — please feel free to reach out!</strong></span> -->
 
 
 # 🔥 News
