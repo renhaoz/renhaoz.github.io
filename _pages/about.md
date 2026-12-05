@@ -20,11 +20,11 @@ My research lies in **reinforcement learning**, bridging theory and practice. On
 
 <p style="color: #b42318;">
   <strong>
-    I’ll be at NeurIPS 2026 in Atlanta! If you’ll be there too, I’d love to hear what you’re working on or just grab a coffee. Feel free to <a href="mailto:renhaozhang@cs.umass.edu" style="color: inherit; text-decoration: underline;">email me</a>!
+    I’ll be at NeurIPS 2026 in Atlanta! If you’ll be there too, I’d love to hear what you’re working on or just grab a coffee. Feel free to <a href="mailto:renhaozhang@umass.edu" style="color: inherit; text-decoration: underline;">email me</a>!
   </strong>
 </p>
 
-<!-- <span style="color:#b30000;"><strong>Actively seeking Summer 2027 internship opportunities — please feel free to reach out!</strong></span> -->
+<span style="color:#b30000;"><strong>Actively seeking Summer 2027 internship opportunities — please feel free to reach out!</strong></span>
 
 
 # 🔥 News
