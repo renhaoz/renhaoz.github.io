@@ -290,9 +290,30 @@ Advisors: [Xuanheng Li](http://faculty.dlut.edu.cn/2018011001/en/index.htm), [Sh
 <div class="paper-box-right">
   <div class="paper-box-text" markdown="1">
 
-Amazon — AWS Quick team, Santa Clara, CA
+TikTok (ByteDance), Bellevue, WA
 
-Applied Scientist Intern, *2026.05 – 2026.08*
+Research Scientist Intern, *02/2027 – 05/2027*
+
+<!-- Host: -->
+
+Project: Trust and Safety - Multimodal LLM
+
+  </div>
+  <div class="paper-box-image">
+    <div>
+      <a href="https://www.tiktok.com/">
+        <img src="/images/tiktok.png" alt="TikTok" />
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="paper-box-right">
+  <div class="paper-box-text" markdown="1">
+
+AWS — Quick team, Santa Clara, CA
+
+Applied Scientist Intern, *05/2026 – 08/2026*
 
 Host: Arshit Gupta, Han He, Sailik Sengupta, James Gung 
 
@@ -313,7 +334,7 @@ Project: Agentic planning with temporal reasoning.
 
 Amazon — SCOT team, Bellevue, WA
 
-Applied Scientist Intern, *2025.05 – 2025.08*
+Applied Scientist Intern, *05/2025 – 08/2025*
 
 Host: Mitchell Joblin, Alvaro Maggiar
 
@@ -334,7 +355,7 @@ Project: Learning Optimal Inventory Policies under Product Substitution using Hi
 
 <!-- Dalian Hi-think Computer Technology Corp, Dalian, China
 
-Research Intern, AI Lab, *2022.04 – 2022.06*
+Research Intern, AI Lab, *04/2022 – 06/2022*
 
 Projects: Japanese script recognition; defect detection; deep learning framework migration.
 
@@ -346,7 +367,7 @@ Projects: Japanese script recognition; defect detection; deep learning framework
 
 Panasonic Software Development, Dalian, China
 
-Algorithm Engineer Intern, *2021.06 – 2021.07*
+Algorithm Engineer Intern, *06/2021 – 07/2021*
 
 Project: Face recognition–based time and attendance system
 
